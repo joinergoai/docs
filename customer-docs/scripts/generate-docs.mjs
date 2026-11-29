@@ -870,7 +870,6 @@ const articleBeforeStartTitles = new Set([
   "Grant meeting/reporting access",
   "Global meeting access",
   "Sync CRM/settings to team members",
-  "Reporting email cadences",
   "Email/Slack delivery for scheduled runs",
   "Share charts/dashboards",
   "Expired grants and reconnecting",
@@ -2300,18 +2299,6 @@ function setupSteps(row) {
       "Check that the underlying fields are mapped and populated.",
       "Understand whether historical data is available or needs backfill.",
       "Contact support for high-volume reporting backfill needs.",
-    ],
-    "Reporting email cadences": [
-      "Choose the report or dashboard to send.",
-      "Set recipients, cadence, and filters.",
-      "Preview the email before enabling the cadence.",
-      "Review run history after the first delivery.",
-    ],
-    "Preview/run history": [
-      "Open the reporting cadence or scheduled report.",
-      "Preview the next output.",
-      "Review run history for successful and failed sends.",
-      "Update filters, recipients, or integration connections when failures appear.",
     ],
     "Notetaker adoption dashboard: reading edge cases": [
       "Open the notetaker adoption dashboard.",

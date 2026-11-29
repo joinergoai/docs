@@ -253,8 +253,6 @@ Notable customer examples from the MCP research include AsyncHealth for Outlook/
 | Picklist and numerical buckets | Reporting | Admin; Super Admin | Reporting access | P2 | ReportingProtectedRoute | Reporting | Backlog | Docs |
 | Call grading rubrics | Reporting | Admin; Super Admin | Reporting access | P2 | ReportingProtectedRoute | Reporting | Backlog | Docs |
 | Reporting: competitors, custom fields, and backfill | Reporting | Admin; Super Admin | Reporting access | P1 | ReportingProtectedRoute | Reporting | Backlog | Docs |
-| Reporting email cadences | Reporting | Admin; Super Admin | Reporting access | P1 | ReportingProtectedRoute | Reporting; Email | Backlog | Docs |
-| Preview/run history | Reporting | Admin; Super Admin | Reporting access | P2 | ReportingProtectedRoute | Reporting; Email | Backlog | Docs |
 | Notetaker adoption dashboard: reading edge cases | Reporting | Admin; Super Admin | Reporting access | P1 | ReportingProtectedRoute | Reporting; Notetaker | Backlog | Docs |
 | Cross-org analytics | Reporting | Super Admin | Beta/Gated | P3 | devOnlyLazy CrossOrgAnalytics | Reporting | Backlog | Docs |
 | Admin dashboard overview | Admin | Admin; Super Admin | Admin-only | P1 | AdminRoute | None | Backlog | Docs |
