@@ -77,30 +77,60 @@
         "icon": "plug",
         "root": "customer-docs/integrations/index",
         "pages": [
-          "customer-docs/integrations/salesforce",
-          "customer-docs/integrations/hubspot",
-          "customer-docs/integrations/hubspot-meeting-activities-and-recording-links",
-          "customer-docs/integrations/attio",
-          "customer-docs/integrations/ergo-crm",
-          "customer-docs/integrations/google-workspace",
-          "customer-docs/integrations/microsoft-365",
-          "customer-docs/integrations/slack",
-          "customer-docs/integrations/slack-monitoring-and-pre-call-context",
-          "customer-docs/integrations/slack-ask-ergo-in-a-thread",
-          "customer-docs/integrations/pylon",
-          "customer-docs/integrations/ergo-notetaker",
-          "customer-docs/integrations/gong",
-          "customer-docs/integrations/fireflies",
-          "customer-docs/integrations/circleback",
-          "customer-docs/integrations/bluedot",
-          "customer-docs/integrations/fathom",
-          "customer-docs/integrations/granola",
-          "customer-docs/integrations/outreach",
-          "customer-docs/integrations/nooks",
-          "customer-docs/integrations/salesfinity",
-          "customer-docs/integrations/mcp-external-agent-tools",
-          "customer-docs/integrations/webhooks",
-          "customer-docs/integrations/ergo-api-keys"
+          {
+            "group": "CRM",
+            "pages": [
+              "customer-docs/integrations/salesforce",
+              "customer-docs/integrations/hubspot",
+              "customer-docs/integrations/hubspot-meeting-activities-and-recording-links",
+              "customer-docs/integrations/attio",
+              "customer-docs/integrations/ergo-crm"
+            ]
+          },
+          {
+            "group": "Email and calendar",
+            "pages": [
+              "customer-docs/integrations/google-workspace",
+              "customer-docs/integrations/microsoft-365"
+            ]
+          },
+          {
+            "group": "Slack and Pylon",
+            "pages": [
+              "customer-docs/integrations/slack",
+              "customer-docs/integrations/slack-monitoring-and-pre-call-context",
+              "customer-docs/integrations/slack-ask-ergo-in-a-thread",
+              "customer-docs/integrations/pylon"
+            ]
+          },
+          {
+            "group": "Notetakers and call recording",
+            "pages": [
+              "customer-docs/integrations/ergo-notetaker",
+              "customer-docs/integrations/gong",
+              "customer-docs/integrations/fireflies",
+              "customer-docs/integrations/circleback",
+              "customer-docs/integrations/bluedot",
+              "customer-docs/integrations/fathom",
+              "customer-docs/integrations/granola"
+            ]
+          },
+          {
+            "group": "Dialers",
+            "pages": [
+              "customer-docs/integrations/outreach",
+              "customer-docs/integrations/nooks",
+              "customer-docs/integrations/salesfinity"
+            ]
+          },
+          {
+            "group": "MCP, API and webhooks",
+            "pages": [
+              "customer-docs/integrations/mcp-external-agent-tools",
+              "customer-docs/integrations/webhooks",
+              "customer-docs/integrations/ergo-api-keys"
+            ]
+          }
         ]
       },
       {
