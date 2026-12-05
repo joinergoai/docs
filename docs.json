@@ -86,6 +86,7 @@
           "customer-docs/integrations/microsoft-365",
           "customer-docs/integrations/slack",
           "customer-docs/integrations/slack-monitoring-and-pre-call-context",
+          "customer-docs/integrations/slack-ask-ergo-in-a-thread",
           "customer-docs/integrations/pylon",
           "customer-docs/integrations/ergo-notetaker",
           "customer-docs/integrations/gong",
